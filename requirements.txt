@@ -1,0 +1,7 @@
+streamlit
+supabase
+python-dotenv
+requests
+google-generativeai
+Pillow
+pytesseract
